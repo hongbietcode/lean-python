@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Lộ trình học Python từ cơ bản đến nâng cao - Web Development Focus"
 readme = "README.md"
 requires-python = ">=3.11"
+license = {text = "MIT"}
 dependencies = [
     # Jupyter & Interactive
     "jupyter>=1.0.0",
@@ -18,6 +19,12 @@ dependencies = [
     "ruff>=0.1.0",
     "mypy>=1.8.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/huutri/lean-python"
+Documentation = "https://github.com/huutri/lean-python#readme"
+Repository = "https://github.com/huutri/lean-python.git"
+Issues = "https://github.com/huutri/lean-python/issues"
 
 [project.optional-dependencies]
 # Phase 1-3: Python Fundamentals & Advanced
@@ -84,11 +91,18 @@ deployment = [
 dev = [
     "lean-python[web-basics,flask,database,django,fastapi,testing,deployment]",
     "ipython>=8.20.0",
+    "pre-commit>=3.6.0",
+    "nbval>=0.11.0",
 ]
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# This is a learning materials project
+# Include the lean_python package for proper installation
+packages = ["lean_python"]
 
 [tool.black]
 line-length = 88
@@ -98,6 +112,8 @@ include = '\.pyi?$'
 [tool.ruff]
 line-length = 88
 target-version = "py311"
+
+[tool.ruff.lint]
 select = [
     "E",  # pycodestyle errors
     "W",  # pycodestyle warnings

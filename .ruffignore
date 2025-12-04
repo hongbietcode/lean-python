@@ -1,0 +1,13 @@
+# Jupyter notebooks contain intentional examples
+# that may violate linting rules for pedagogical purposes
+*.ipynb
+
+# Ignore build artifacts
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+htmlcov/
+.coverage

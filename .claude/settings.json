@@ -1,0 +1,20 @@
+{
+    "permissions": {
+        "deny": [
+            "Read(/.env)",
+            "Read(/**/.env)"
+        ],
+        "defaultMode": "default"
+    },
+    "enabledPlugins": {
+        "agent-sdk-dev@claude-code-plugins": true,
+        "commit-commands@claude-code-plugins": true,
+        "feature-dev@claude-code-plugins": true,
+        "full-stack-orchestration@claude-code-workflows": true
+    },
+    "enableAllProjectMcpServers": false,
+    "enabledMcpjsonServers": [
+        "context7"
+    ],
+    "alwaysThinkingEnabled": true
+}
